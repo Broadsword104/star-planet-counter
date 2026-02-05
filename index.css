@@ -1,0 +1,61 @@
+body {
+    background-image: url("klemen-vrankar-stars.jpg"); /* background-image: url("station.jpg"); */
+    background-size: cover; /* changed from contain */
+    background-repeat: no-repeat; /* new line */
+    /* font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; */ 
+    /* from tutor's introductory comments (revisited) apparently I couls simply have swapped the order these were list so the one I preferred was at the fron of the list!! */
+    font-family: "Merienda", cursive;
+        /* .merienda-<uniquifier> {
+        font-family: "Merienda", cursive;
+        font-optical-sizing: auto;
+        font-weight: <weight>;
+        font-style: normal;
+        } */
+    font-weight: bold; /* new line */
+    text-align: center;
+    height: 100vh; /* Height: 100vh is 100 % of view height so image stretches… new line post tutor demo */
+    /* width: 720px  new lines */
+}
+
+.counter {
+    /* height: 400px; 
+    max-height: 400px; lines removed post tutor demo */ 
+    border: 3px solid; /* new post tutor demo - inherits colour of bisque from below :-) */
+    border-radius: 10px; /* new post tutor demo */
+    max-width: 80%; /* changed - from 260px - to this post demo which maintains the .counter @ 80% of current window */
+    margin: 100px auto; /* new post tutor demo - value of just 'auto' always centred */
+    color: bisque; /* new line as per task as default of black was invisible here! */
+}
+
+h1 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 50px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+button {
+    border: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+#increment-btn {
+    background: blue; /* changed from background: darkred; */
+    border: 3px solid red; /* new line as per task */
+}
+
+#save-btn {
+    background: orange;/* changed from background: darkgreen; */
+    border: 5px solid green; /* background: darkred; */
+}
+
